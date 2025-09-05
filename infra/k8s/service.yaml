@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pensive-aarav-082f9472a9-srv
+spec:
+  selector:
+    app: pensive-aarav-082f9472a9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
